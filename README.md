@@ -11,7 +11,7 @@ e Visão Computacional. Atualmente integrando AWS ao meu workflow de dados.
 **Projetos em destaque**
 
 🌿 Detecção de pragas em plantas com CNNs (PyTorch · TensorFlow)
-📐 Ferramenta para ensino de métodos numéricos — IC na UTFPR (Python · React)
+📐 Ferramenta para ensino de métodos numéricos - IC na UTFPR (Python · React)
 🔁 Estudos e pipelines com Apache Airflow
 
 ---
