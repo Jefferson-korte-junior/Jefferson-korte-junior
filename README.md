@@ -2,7 +2,7 @@
 
 Estudante de Ciência da Computação na UTFPR · Santa Helena, PR
 
-Trabalho com dados, modelos e código — do experimento à solução funcional.
+Trabalho com dados, modelos e código, do experimento à solução funcional.
 Nos últimos 2 anos construí base prática em Machine Learning, Deep Learning
 e Visão Computacional. Atualmente integrando AWS ao meu workflow de dados.
 
